@@ -19,7 +19,7 @@ Unlike `mpremote mip`, which requires a physical microcontroller connected over 
 Run on-demand via [`uvx`](https://astral.sh):
 
 ```bash
-uvx mpyget install usb-device-hid
+uvx mpyget add usb-device-hid
 ```
 
 Or install globally:
@@ -33,13 +33,13 @@ pip install mpyget
 
 ```bash
 # Install into ./lib (default)
-mpyget install usb-device-hid
+mpyget add usb-device-hid
 
 # Specify a custom target directory
-mpyget install urequests --target ./src/lib
+mpyget add urequests --target ./src/lib
 
 # Install directly from a GitHub repository
-mpyget install github:org/repo
+mpyget add github:org/repo
 ```
 
 ## Key Capabilities
@@ -52,6 +52,6 @@ mpyget install github:org/repo
 
 ## IDE Integration
 
-1. **Fetch**: Run `mpyget install <package>` in your project root to populate `./lib`.
+1. **Fetch**: Run `mpyget add <package>` in your project root to populate `./lib`.
 2. **Index**: Mark `./lib` as **Sources Root** in PyCharm, or add `./lib` to `python.analysis.extraPaths` in VS Code.
 3. **Deploy**: Use your IDE's standard run/sync action to flash both your application code and `./lib` onto your ESP32 or RP2040 board.
